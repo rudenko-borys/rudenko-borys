@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Borys 👋
 
-<!--
-**rudenko-borys/rudenko-borys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Web Developer working with PHP and modern JavaScript.
+I build scalable, well-structured applications with clean and maintainable code.
+I enjoy solving problems, learning new tools, improving code quality and working with teams where people support each other and share knowledge.
 
-Here are some ideas to get you started:
+## 🚀 What I do
+- Develop backend systems using PHP and Symfony
+- Design clean APIs and maintainable architectures
+- Build frontend interfaces with React when needed
+- Help teams improve code quality and development processes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 What I value
+- Clean, readable and predictable code
+- Clear communication and realistic estimates
+- Practical solutions over overengineering
+- Long-term maintainability
+
+## 🛠 Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=php,symfony,laravel,js,react,jquery,py,django,mysql,postgres,docker&theme=dark)](https://skillicons.dev)
