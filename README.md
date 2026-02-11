@@ -5,9 +5,9 @@ I build scalable, well-structured applications with clean and maintainable code.
 I enjoy solving problems, learning new tools, improving code quality and working with teams where people support each other and share knowledge.
 
 ## 🚀 What I do
-- Develop backend systems using PHP and Symfony
+- Develop back-end systems using PHP and Symfony
 - Design clean APIs and maintainable architectures
-- Build frontend interfaces with React when needed
+- Build front-end interfaces with React when needed
 - Help teams improve code quality and development processes
 
 ## 💡 What I value
